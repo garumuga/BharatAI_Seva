@@ -1,0 +1,1 @@
+{"version":3,"file":"AIProvider.js","sourceRoot":"","sources":["../../../../src/modules/ai/providers/AIProvider.ts"],"names":[],"mappings":"","sourcesContent":["import { ChatRequest } from \"../dto/ChatRequest.js\";\r\n\r\nexport interface AIProvider {\r\n\r\n    chat(request: ChatRequest): Promise<string>;\r\n\r\n}"]}

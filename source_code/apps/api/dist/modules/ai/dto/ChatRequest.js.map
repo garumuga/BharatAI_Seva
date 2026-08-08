@@ -1,0 +1,1 @@
+{"version":3,"file":"ChatRequest.js","sourceRoot":"","sources":["../../../../src/modules/ai/dto/ChatRequest.ts"],"names":[],"mappings":"","sourcesContent":["import { ChatMessage } from \"../types/ChatMessage.js\";\r\n\r\nexport interface ChatRequest {\r\n\r\n    language: string;\r\n\r\n    messages: ChatMessage[];\r\n\r\n}"]}

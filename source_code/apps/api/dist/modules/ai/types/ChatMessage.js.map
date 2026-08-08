@@ -1,0 +1,1 @@
+{"version":3,"file":"ChatMessage.js","sourceRoot":"","sources":["../../../../src/modules/ai/types/ChatMessage.ts"],"names":[],"mappings":"","sourcesContent":["export interface ChatMessage {\r\n\r\n    role: \"user\" | \"assistant\" | \"system\";\r\n\r\n    content: string;\r\n\r\n}"]}
